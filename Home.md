@@ -1,4 +1,4 @@
-# Create Java project in Eclipse and add to repository
+# Create Java project in Eclipse and add it to repository
 
 You want to start a new Java project in eclipse, _e.g._ `SoftClipBamReads`, and you want to add it to github so that local changes are then committed to github. This is hack really, first create the project in current Eclipse workspace, then copy to local svn repo, commit and check it out from remote repository.
 
